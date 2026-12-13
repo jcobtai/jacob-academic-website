@@ -14,7 +14,7 @@ Clone the repo and open `index.html` in any browser. No build step or dependenci
 
 ```
 git clone https://github.com/jcobtai/jacob-academic-website.git
-cd YOUR-REPO
+cd jacob-academic-website
 open index.html
 ```
 
