@@ -13,10 +13,10 @@ Personal academic website with a home page and resume page.
 Clone the repo and open `index.html` in any browser. No build step or dependencies.
 
 ```
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO.git
+git clone https://github.com/jcobtai/jacob-academic-website.git
 cd YOUR-REPO
 open index.html
 ```
 
 ## Live site
-Hosted with GitHub Pages: https://YOUR-USERNAME.github.io/YOUR-REPO/
+Hosted with GitHub Pages: https://jcobtai.github.io/jacob-academic-website/
