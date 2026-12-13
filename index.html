@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jacob Tai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top bar -->
+  <header class="navbar">
+    <a class="brand" href="index.html">Jacob Tai</a>
+    <nav class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="resume.html">Resume</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <!-- background -->
+    <svg class="hero-bg" viewBox="0 0 1440 800" preserveAspectRatio="none" aria-hidden="true">
+      <polygon fill="#0e2342" points="0,170 260,130 520,190 780,90 1040,150 1260,60 1440,110 1440,800 0,800"/>
+      <polygon fill="#112a4f" points="0,330 200,280 460,350 700,250 960,320 1200,230 1440,300 1440,800 0,800"/>
+      <polygon fill="#14325c" points="0,520 240,440 480,560 760,470 1000,540 1240,450 1440,520 1440,800 0,800"/>
+      <polygon fill="#173866" points="0,690 300,610 560,700 820,620 1100,690 1300,630 1440,670 1440,800 0,800"/>
+    </svg>
+
+    <div class="hero-inner">
+      <div class="profile">
+        <div class="avatar-wrap">
+          <img class="avatar" src="photo.jpg" alt="Photo of Jacob Tai">
+        </div>
+        <h3>Jacob Tai</h3>
+        <div class="role">Statistics &amp; Data Science</div>
+        <div class="org">UCLA</div>
+
+        <div class="socials">
+          <a href="mailto:jacobtai@g.ucla.edu" aria-label="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.9 7.9"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/jacob-tai" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: about -->
+      <div class="about">
+        <h2>About Me</h2>
+        <p>
+          I am a fourth-year Statistics and Data Science undergradute student at UCLA. I hope to pivot into engineering or cybersecurity in
+          a graduate program and I love building things where data intersects with my passions. Beyond academics, I serve as the Design Chair of the Bruin Auto Club and VP of Marketing at CS BASE.
+        </p>
+
+        <a class="btn" href="resume.pdf" download>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download CV
+        </a>
+
+        <div class="columns">
+          <div>
+            <h4>Interests</h4>
+            <ul class="interests">
+              <li>Statistical Modeling</li>
+              <li>Automotive Engineering</li>
+              <li>Cybersecurity</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Education</h4>
+            <ul class="edu">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+                <div>
+                  <div class="degree">BS Statistics and Data Science</div>
+                  <div class="school">University of California, Los Angeles</div>
+                </div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+                <div>
+                  <div class="degree">Transfer Coursework</div>
+                  <div class="school">Pasadena City College</div>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project -->
+  <section class="section">
+    <h2>Featured Projects</h2>
+    <div class="project-card">
+      <h3><a href="https://bimmer-part-picker.vercel.app" target="_blank" rel="noopener">Bimmer Part Picker </a></h3>
+      <div class="tags">
+        <span class="tag">Web App</span>
+        <span class="tag">Web Scraping</span>
+      </div>
+      <p>
+        A part picker for BMW M performance exhaust systems. Users pick their chassis,
+        build out a system from downpipes to intakes using parts indexed from 100+
+        retailers, and the tool checks compatibility while keeping a running total.
+        It also has curated build guides, community builds, and part submissions,
+        covering 7 engines and 15 chassis.
+      </p>
+      <a class="project-link" href="https://bimmer-part-picker.vercel.app" target="_blank" rel="noopener">Visit live site →</a>
+    </div>
+
+    <div class="project-card">
+        <h3><a href="https://bruin-auto-club.vercel.app" target="_blank" rel="noopener">Bruin Auto Club Website</a></h3>
+      <div class="tags">
+        <span class="tag">Google Cloud</span>
+        <span class="tag">Google Calendar API</span>
+        <span class="tag">E-commerce</span>
+      </div>
+      <p>
+        I built the official website for the Bruin Auto Club. It runs on Google Cloud,
+        pulls club events straight from the Google Calendar API so members always see
+        what's coming up, and has a merch store for club apparel.
+      </p>
+      <a class="project-link" href="https://bruin-auto-club.vercel.app" target="_blank" rel="noopener">Visit live site →</a>
+    </div>
+  </section>
+
+  <footer>&copy; 2026 Jacob Tai</footer>
+
+  <script>
+    const toggle = document.getElementById("theme-toggle");
+    try {
+      if (localStorage.getItem("theme") === "dark") document.body.classList.add("dark");
+    } catch (e) {}
+    toggle.addEventListener("click", () => {
+      document.body.classList.toggle("dark");
+      try {
+        localStorage.setItem("theme", document.body.classList.contains("dark") ? "dark" : "light");
+      } catch (e) {}
+    });
+  </script>
+</body>
+</html>
